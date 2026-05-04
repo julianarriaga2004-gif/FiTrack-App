@@ -105,6 +105,10 @@ C. Cloud Synchronization
 ## IX. Conclusion
 FiTrack addresses a common issue in fitness tracking by prioritizing simplicity and usability. By removing unnecessary complexity, the application encourages consistent use and enables users to effectively monitor their progress. With a scalable architecture and planned enhancements, FiTrack has strong potential for future growth and expansion.
 
+
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/613c3773-9ba4-419d-aa30-21eec71d5802" />
+
+
 ---
 
 ## X. References
